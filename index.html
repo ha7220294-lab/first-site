@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAIDEX — Designing the Digital Frontier</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== PARTICLE CANVAS ===== -->
+<canvas id="particleCanvas" class="particle-canvas" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg haidex-nav fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand haidex-brand" href="#home">
+      <span class="brand-dot"></span>
+      <span class="brand-text">HAIDEX</span>
+    </a>
+
+    <button class="navbar-toggler haidex-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto haidex-nav-links">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn haidex-btn-primary haidex-cta">LET'S CONNECT</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero-section" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb orb-a"></div>
+  <div class="hero-orb orb-b"></div>
+  <div class="hero-orb orb-c"></div>
+
+  <div class="container hero-inner">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7 hero-text-col">
+        <div class="hero-eyebrow" id="typewriter" aria-live="polite">INITIALIZING HAIDEX SYSTEM...</div>
+        <h1 class="hero-title">
+          BUILDING DIGITAL<br>
+          EXPERIENCES <span class="glitch-text" data-text="BEYOND LIMITS.">BEYOND LIMITS.</span>
+        </h1>
+        <p class="hero-desc">
+          Exploring the world of web development, creative coding, and futuristic digital interfaces — one project at a time.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn haidex-btn-primary ripple">EXPLORE PROJECTS</a>
+          <a href="#contact" class="btn haidex-btn-ghost ripple">CONTACT ME</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-val">ICS</span><span class="stat-lbl">Physics</span></div>
+          <div class="stat-item"><span class="stat-val">WEB</span><span class="stat-lbl">Developer</span></div>
+          <div class="stat-item"><span class="stat-val">UI/UX</span><span class="stat-lbl">Enthusiast</span></div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 hero-visual-col">
+        <div class="hero-visual" id="heroVisual">
+          <div class="reticle-ring ring-outer"></div>
+          <div class="reticle-ring ring-mid"></div>
+          <div class="reticle-ring ring-inner"></div>
+          <div class="reticle-crosshair h-line"></div>
+          <div class="reticle-crosshair v-line"></div>
+          <div class="reticle-scan"></div>
+          <div class="reticle-core"></div>
+          <div class="corner-bracket tl"></div>
+          <div class="corner-bracket tr"></div>
+          <div class="corner-bracket bl"></div>
+          <div class="corner-bracket br"></div>
+          <div class="visual-label lbl-1">SYS//ONLINE</div>
+          <div class="visual-label lbl-2">SCAN 98.4%</div>
+          <div class="visual-label lbl-3">ID:HDX-001</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">SCROLL</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===== TARGETING SYSTEM ===== -->
+<section class="target-section" id="targeting">
+  <div class="container">
+    <div class="target-stage" id="targetStage">
+      <div class="target-ring tr-1"></div>
+      <div class="target-ring tr-2"></div>
+      <div class="target-ring tr-3"></div>
+      <div class="target-ring tr-4"></div>
+      <div class="target-beam"></div>
+      <div class="target-pulse"></div>
+      <div class="target-cross target-cross-h"></div>
+      <div class="target-cross target-cross-v"></div>
+      <div class="target-label tl-a">TARGET ACQUIRED</div>
+      <div class="target-label tl-b">LAT 00.00 / LON 00.00</div>
+      <div class="target-label tl-c">SIGNAL LOCKED</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section-block" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 01 — WHO AM I</span>
+      <h2 class="section-title">BEYOND <span class="accent">THE CODE.</span></h2>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5 reveal">
+        <div class="about-avatar glass-card">
+          <div class="avatar-frame">
+            <div class="avatar-core">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="avgrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#22d3ee"/>
+                    <stop offset="100%" stop-color="#a855f7"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="60" cy="40" r="18" stroke="url(#avgrad)" stroke-width="2"/>
+                <path d="M24 108c0-20 16-36 36-36s36 16 36 36" stroke="url(#avgrad)" stroke-width="2" fill="none"/>
+              </svg>
+            </div>
+            <div class="avatar-scan"></div>
+          </div>
+          <div class="avatar-meta">
+            <div class="meta-row"><span>STATUS</span><span class="ok">● ACTIVE</span></div>
+            <div class="meta-row"><span>CLEARANCE</span><span>LEVEL 01</span></div>
+            <div class="meta-row"><span>LOCATION</span><span>EDITABLE — ADD CITY</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <div class="about-content glass-card">
+          <p class="about-text">
+            I'm exploring modern web technologies and working toward creating digital experiences that combine thoughtful design, clean code, and meaningful interactions.
+          </p>
+
+          <div class="info-panel">
+            <div class="info-row"><span class="info-label">IDENTITY</span><span class="info-val">HAIDEX</span></div>
+            <div class="info-row"><span class="info-label">ROLE</span><span class="info-val">Aspiring Web Developer</span></div>
+            <div class="info-row"><span class="info-label">EDUCATION</span><span class="info-val">Intermediate (ICS with Physics)</span></div>
+            <div class="info-row"><span class="info-label">FOCUS</span><span class="info-val">Frontend & Interactive Web</span></div>
+            <div class="info-row"><span class="info-label">EMAIL</span><span class="info-val">EDITABLE — ADD EMAIL</span></div>
+          </div>
+
+          <div class="about-actions">
+            <button class="btn haidex-btn-ghost ripple" id="cvBtn" data-configured="false">DOWNLOAD CV</button>
+            <a href="#contact" class="btn haidex-btn-primary ripple">GET IN TOUCH</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section-block" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 02 — STACK</span>
+      <h2 class="section-title">SKILLS & <span class="accent">TECHNOLOGIES.</span></h2>
+    </div>
+
+    <div class="row g-4" id="skillsGrid">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16l-1.5 15L12 21 5.5 18z"/><path d="M7.5 8h9l-.5 5-4 1.5-4-1.5z"/></svg></div>
+          <h3>HTML5</h3>
+          <p>Semantic, accessible markup that forms the structural backbone of every modern web page.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6c0 5-3.5 9-9 10-5.5-1-9-5-9-10V6z"/></svg></div>
+          <h3>CSS3</h3>
+          <p>Responsive layouts, animations, custom properties, and creative UI styling.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <h3>JavaScript</h3>
+          <p>Dynamic interactions, DOM manipulation, and modern ES6+ features.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="12" rx="2"/><rect x="18" y="9" width="4" height="11" rx="1"/></svg></div>
+          <h3>Responsive Web Design</h3>
+          <p>Mobile-first layouts using fluid grids, flexbox, and media queries.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18"/></svg></div>
+          <h3>UI/UX Design</h3>
+          <p>Thinking in user flows, hierarchy, contrast, and intentional visual systems.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+          <h3>MySQL</h3>
+          <p>Relational database fundamentals, queries, and structured data design.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="skill-card glass-card">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8l-1 12-3 2-3-2z"/><path d="M6 8H4v12h4"/></svg></div>
+          <h3>PHP</h3>
+          <p>Server-side scripting foundations, form handling, and backend logic basics.</p>
+          <div class="skill-bar"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section-block" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 03 — WORK</span>
+      <h2 class="section-title">SELECTED DIGITAL <span class="accent">EXPERIMENTS.</span></h2>
+    </div>
+
+    <div class="project-filters reveal" role="tablist" aria-label="Project filters">
+      <button class="filter-btn active" data-filter="all">ALL</button>
+      <button class="filter-btn" data-filter="website">WEBSITES</button>
+      <button class="filter-btn" data-filter="ui">UI EXPERIMENTS</button>
+      <button class="filter-btn" data-filter="js">JAVASCRIPT</button>
+    </div>
+
+    <div class="row g-4" id="projectsGrid">
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="website">
+        <div class="project-card glass-card">
+          <div class="project-thumb">
+            <div class="thumb-overlay"></div>
+            <span class="project-status">DEMO ENTRY</span>
+          </div>
+          <div class="project-body">
+            <h3>Sample Website Layout</h3>
+            <p>Editable placeholder project. Replace with your real work.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+            <div class="project-links">
+              <span class="link-disabled">Demo — not configured</span>
+              <span class="link-disabled">Source — not configured</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="ui">
+        <div class="project-card glass-card">
+          <div class="project-thumb">
+            <div class="thumb-overlay"></div>
+            <span class="project-status">DEMO ENTRY</span>
+          </div>
+          <div class="project-body">
+            <h3>UI Experiment Concept</h3>
+            <p>Editable placeholder project. Replace with your real work.</p>
+            <div class="project-tags"><span>CSS</span><span>UI</span></div>
+            <div class="project-links">
+              <span class="link-disabled">Demo — not configured</span>
+              <span class="link-disabled">Source — not configured</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-item reveal" data-category="js">
+        <div class="project-card glass-card">
+          <div class="project-thumb">
+            <div class="thumb-overlay"></div>
+            <span class="project-status">DEMO ENTRY</span>
+          </div>
+          <div class="project-body">
+            <h3>JavaScript Mini App Concept</h3>
+            <p>Editable placeholder project. Replace with your real work.</p>
+            <div class="project-tags"><span>JS</span><span>DOM</span></div>
+            <div class="project-links">
+              <span class="link-disabled">Demo — not configured</span>
+              <span class="link-disabled">Source — not configured</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="projects-empty reveal" id="projectsEmpty" hidden>
+      <div class="empty-inner glass-card">
+        <h3>NO PROJECTS IN THIS CATEGORY</h3>
+        <p>Add real projects by editing the HTML and linking live demos and source code.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section-block" id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 04 — LEARNING PATH</span>
+      <h2 class="section-title">EDUCATION <span class="accent">TIMELINE.</span></h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-node reveal">
+        <div class="node-dot"></div>
+        <div class="timeline-card glass-card">
+          <span class="tl-status">CURRENT</span>
+          <h3>Intermediate (ICS with Physics)</h3>
+          <p class="tl-field">Field: Computer Science</p>
+          <ul class="tl-meta">
+            <li><span>INSTITUTION</span><span class="editable">EDITABLE — ADD INSTITUTION</span></li>
+            <li><span>START YEAR</span><span class="editable">EDITABLE — ADD YEAR</span></li>
+            <li><span>COMPLETION</span><span class="editable">Status to be updated</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section-block" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 05 — CAPABILITIES</span>
+      <h2 class="section-title">WHAT I CAN <span class="accent">BUILD.</span></h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="service-card glass-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 18v2"/></svg></div>
+          <h3>Responsive Interfaces</h3>
+          <p>Layouts that adapt cleanly across desktop, tablet, and mobile devices.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="service-card glass-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16"/></svg></div>
+          <h3>Landing Pages</h3>
+          <p>Focused, single-page experiences designed around clarity and purpose.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="service-card glass-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-4 6 4 6M16 6l4 6-4 6M14 4l-4 16"/></svg></div>
+          <h3>Frontend Development</h3>
+          <p>Turning designs into working, clean, semantic frontend code.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="service-card glass-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>Interactive Experiences</h3>
+          <p>Micro-interactions, animations, and small JS-driven experiences.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section-block" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// 06 — SIGNAL</span>
+      <h2 class="section-title">LET'S CREATE <span class="accent">SOMETHING.</span></h2>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-5 reveal">
+        <div class="contact-info glass-card">
+          <h3>TRANSMISSION INFO</h3>
+          <p class="contact-note">Configure a real backend or email address to enable message delivery.</p>
+          <ul class="contact-list">
+            <li><span>EMAIL</span><span class="editable">EDITABLE — ADD EMAIL</span></li>
+            <li><span>GITHUB</span><span class="editable">EDITABLE — ADD URL</span></li>
+            <li><span>LINKEDIN</span><span class="editable">EDITABLE — ADD URL</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-lg-7 reveal">
+        <form class="contact-form glass-card" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cfName">Full Name</label>
+              <input type="text" id="cfName" name="name" maxlength="80" required>
+              <span class="field-error" data-for="cfName"></span>
+            </div>
+            <div class="form-group">
+              <label for="cfEmail">Email Address</label>
+              <input type="email" id="cfEmail" name="email" maxlength="120" required>
+              <span class="field-error" data-for="cfEmail"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cfSubject">Subject</label>
+            <input type="text" id="cfSubject" name="subject" maxlength="120" required>
+            <span class="field-error" data-for="cfSubject"></span>
+          </div>
+          <div class="form-group">
+            <label for="cfMessage">Message</label>
+            <textarea id="cfMessage" name="message" rows="5" maxlength="1000" required></textarea>
+            <span class="field-error" data-for="cfMessage"></span>
+          </div>
+          <button type="submit" class="btn haidex-btn-primary ripple" id="cfSubmit">SEND MESSAGE</button>
+          <div class="form-notice" id="formNotice" hidden></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="haidex-footer">
+  <div class="footer-grid-bg"></div>
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <div class="footer-brand"><span class="brand-dot"></span> HAIDEX</div>
+      <p class="footer-tagline">DESIGNING THE DIGITAL FRONTIER.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>NAVIGATE</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>SOCIAL</h4>
+      <ul class="footer-links">
+        <li><span class="editable">GitHub — not configured</span></li>
+        <li><span class="editable">LinkedIn — not configured</span></li>
+        <li><span class="editable">Email — not configured</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-separator"></div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> HAIDEX. All rights reserved.</p>
+    <p class="footer-status">SYS://ONLINE · BUILD 1.0 · <span id="clock">--:--:--</span></p>
+    <button class="btn haidex-btn-ghost ripple" id="backToTop" aria-label="Back to top">↑ TOP</button>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
